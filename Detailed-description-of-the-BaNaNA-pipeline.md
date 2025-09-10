@@ -1,6 +1,7 @@
 # Welcome to the BaNaNA Wiki!
 
 <p align="center"><img src="https://github.com/ibe-uw/BaNaNA/blob/main/imgs/graphical_abstract.png" height="400"/></p> 
+<p align="right">Created with BioRender.com</p> 
 
 The pipeline takes as an input basecalled and demultiplexed reads in a FASTQ format and outputs four files, which are placed in the `final` folder. The four output files are:
 * `otus.fasta` - final OTUs sequences
